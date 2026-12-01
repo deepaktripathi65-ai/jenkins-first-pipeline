@@ -18,9 +18,8 @@ pipeline {
 
         stage('Deploy') {
             steps {
-                echo echo 'Deploying website to Apache...'
-                sh 'sudo cp index.html /var/www/html/index.html'
-                '
+                echo 'Deploying website to Apache...'
+                sh 'sudo /usr/bin/cp index.html /var/www/html/index.html'
             }
         }
     }
