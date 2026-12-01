@@ -18,7 +18,9 @@ pipeline {
 
         stage('Deploy') {
             steps {
-                echo 'Website deployment practice completed!'
+                echo echo 'Deploying website to Apache...'
+                sh 'sudo cp index.html /var/www/html/index.html'
+                '
             }
         }
     }
